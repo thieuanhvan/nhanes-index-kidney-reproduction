@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Reconstruction of published NHANES estimates of composite indices and chronic kidney disease: code and derived data"
+type: software
+version: 1.4.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/thieuanhvan/nhanes-index-kidney-reproduction"
+authors:
+  - family-names: Thieu
+    given-names: Van
+    affiliation: "University of Information Technology, Vietnam National University Ho Chi Minh City"
+  - family-names: Cao
+    given-names: "Nhan T."
+    affiliation: "University of Information Technology, Vietnam National University Ho Chi Minh City"
