@@ -1,0 +1,26 @@
+1c8c318fda run fail OR 1.81 -> 1.887 N 10968 -> 14420 b2 independent builder 10/12/2026.
+250e5761d5 run fail OR 1.47 -> 1.066 N 7760 -> 14180 b2 builder
+30eae6044c run fail OR 1.33 -> 1.307 N 2770 -> 4090 b2 builder, written blind to the first builder
+3865be04bf run fail OR 1.85 -> 84.88 N 28231 -> 25451 second independent builder (b2), written before first execution. Observation, no
+450ed6ebb6 run fail OR 2.73 -> 2.971 N 5943 -> 4758 b2 builder. RC quartile cuts [np.float64(12.0), np.float64(18.0), np.float64(27.
+53ca68a923 run fail OR 0.705 -> 0.6849 N 26996 -> 10490 b2 builder, written blind to the first builder
+76d45e5c64 run fail OR 6.73 -> 6.169 N 7138 -> 528 b2 independent builder 10/12/2026.
+79f1e21c4c run fail OR 4.03 -> 1.639 N 18078 -> 17677 b2 independent builder. Table 1 alcohol mean 4.29 days suggests the raw ALQ120Q 
+8a9e8d47ec run fail OR 1.37 -> 1.446 N 15360 -> 4886 b2 independent builder 10/12/2026. Table 1 CRP upper quartile is 2.63 in every c
+988df86a79 run fail OR 1.16 -> 1.175 N 19317 -> 5108 b2 builder, written blind to the first builder
+9cd1df095e run strict_pass OR 1.13 -> 1.085 N 7772 -> 7775 b2 builder, written blind to the first builder
+b966d3cfdc run fail OR 0.69 -> 0.6146 N 4353 -> 5304 b2 independent builder 10/12/2026. OGTT read from OGTT_E..OGTT_I via lib.raw; di
+ba21203b93 run fail OR 2.16 -> 1.486 N 1681 -> 1558 second independent builder (b2), written before first execution; tertile cuts [2
+c48bec549c run fail OR 1.13 -> 1.118 N 23879 -> 17716 second independent builder (b2), written before first execution
+<site-packages>\pandas\core\arraylike.py:399: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+cde66dda6a run fail OR 1.86 -> 0.9693 N 24387 -> 17708 b2 independent builder 10/12/2026.
+cf0849f17f run strict_pass OR 1.42 -> 1.386 N 3937 -> 3755 b2 builder, written blind to the first builder
+d22fcf0a95 run fail OR 1.14 -> 1.096 N 25236 -> 20708 b2 independent builder; quartile cuts 12.0238, 13.6511, 15.35
+e1d9d038bb run fail OR 2.43 -> 2.616 N 4010 -> 3287 b2 builder. ln-UHR quartile cuts [np.float64(2.21), np.float64(2.498), np.float6
+e76d3d1271 run fail OR 1.08 -> 1.089 N 21765 -> 18260 b2 builder
+ea130293e0 run fail OR 1.46 -> 1.886 N 3734 -> 1801 b2 independent builder
+edaf91172c run fail OR 0.35 -> 0.3762 N 19426 -> 35022 second independent builder (b2), written before first execution. Post-run fix 1 
+f6e85f9043 run fail OR 1.22 -> 1.514 N 15163 -> 10479 b2 independent builder; CTI uses CRP in mg/dL (crp_mgL / 10) as in the formula
+fad26f18b1 run fail OR 0.97 -> 1.0 N 25181 -> 20655 b2 independent builder
+ff27565860 run fail OR 1.06 -> 1.077 N 8329 -> 6676 b2 builder

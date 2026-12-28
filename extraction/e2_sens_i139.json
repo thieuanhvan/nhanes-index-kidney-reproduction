@@ -1,0 +1,23 @@
+{
+ "ratio_main": {
+  "k": 5,
+  "n": 16,
+  "lo": 0.14164643854782039,
+  "hi": 0.5559564416525933,
+  "reading": "there is a problem"
+ },
+ "ratio_noresc": {
+  "k": 5,
+  "n": 16,
+  "lo": 0.14164643854782039,
+  "hi": 0.5559564416525933,
+  "reading": "there is a problem"
+ },
+ "ratio_diet2d": {
+  "k": 5,
+  "n": 16,
+  "lo": 0.14164643854782039,
+  "hi": 0.5559564416525933,
+  "reading": "there is a problem"
+ }
+}
