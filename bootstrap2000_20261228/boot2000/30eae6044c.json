@@ -1,0 +1,59 @@
+{
+ "rec_id": "30eae6044c",
+ "family": "F3_diet_life",
+ "dag_family": "D4b",
+ "flag_outcome_component": false,
+ "missing_A": "",
+ "missing_B": "physical_activity",
+ "label_A": "sufficient",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "mec",
+ "target": "x",
+ "target_sd": 0.45825148284680567,
+ "n_terms": 19,
+ "added_A": [],
+ "added_B": [
+  "c_pa"
+ ],
+ "n_common": 3755,
+ "n_paper_sample": 3757,
+ "n_neg": 3411,
+ "pir_missing_rate": 0.08536291294911985,
+ "full": {
+  "P": {
+   "logor": 0.08441573135836332,
+   "se": 0.05549259947355308,
+   "n": 3755
+  },
+  "Ps": {
+   "logor": 0.08596131007431257,
+   "se": 0.055729196534132185,
+   "n": 3757
+  },
+  "B": {
+   "logor": 0.08052972204467247,
+   "se": 0.056016147899149944,
+   "n": 3755
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.0015455787159492501,
+ "E3a_A": {
+  "class": "negative",
+  "note": "nothing missing under DAG A (or all present)"
+ },
+ "E3a_B": {
+  "delta": -0.003886009313690847,
+  "lo": -0.011909194606253391,
+  "hi": 0.0007022135295609566,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 45
+}

@@ -1,0 +1,8 @@
+8991f10763 run mec nC 25400 A negative  B negative neg None pos na 263 s
+d22fcf0a95 run mec nC 20681 A negative -0.0008 B negative neg None pos na 320 s
+cde66dda6a run fasting nC 17315 A negative -0.0193 B negative neg None pos na 339 s
+f6e85f9043 run fasting nC 9678 A negative  B negative neg None pos na 164 s
+ff27565860 run mec nC 5027 A negative  B negative neg None pos na 98 s
+cf0849f17f run mec nC 2767 A negative  B negative neg None pos na 40 s
+450ed6ebb6 run fasting nC 4243 A negative  B negative neg None pos na 19 s
+78c5287646 run mec nC 2270 A negative -0.0024 B negative neg None pos na 19 s

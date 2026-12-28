@@ -1,0 +1,71 @@
+{
+ "rec_id": "79f1e21c4c",
+ "family": "F1_tyg",
+ "dag_family": "D1",
+ "flag_outcome_component": false,
+ "missing_A": "pir",
+ "missing_B": "pir|physical_activity|lipid_drugs",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "fasting",
+ "target": "x",
+ "target_sd": 0.6116849185669837,
+ "n_terms": 25,
+ "added_A": [
+  "pir"
+ ],
+ "added_B": [
+  "pir",
+  "c_pa",
+  "c_lipid_rx"
+ ],
+ "n_common": 15884,
+ "n_paper_sample": 17677,
+ "n_neg": 14506,
+ "pir_missing_rate": 0.09250413374977035,
+ "full": {
+  "P": {
+   "logor": 0.2193181341938466,
+   "se": 0.09706648340587636,
+   "n": 15884
+  },
+  "Ps": {
+   "logor": 0.233772038308722,
+   "se": 0.09178437171595498,
+   "n": 17677
+  },
+  "A": {
+   "logor": 0.2189661960299986,
+   "se": 0.09571544395568911,
+   "n": 15884
+  },
+  "B": {
+   "logor": 0.21815252651967051,
+   "se": 0.09535320334644885,
+   "n": 15884
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.014453904114875404,
+ "E3a_A": {
+  "delta": -0.0003519381638480146,
+  "lo": -0.012406324497670915,
+  "hi": 0.010364111925411772,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.001165607674176089,
+  "lo": -0.015311872660121411,
+  "hi": 0.011497794645153688,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 367
+}

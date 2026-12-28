@@ -1,0 +1,65 @@
+{
+ "rec_id": "250e5761d5",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D4b",
+ "flag_outcome_component": false,
+ "missing_A": "pir",
+ "missing_B": "pir",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "fasting",
+ "target": "x",
+ "target_sd": 7.238690622050869,
+ "n_terms": 15,
+ "added_A": [
+  "pir"
+ ],
+ "added_B": [
+  "pir"
+ ],
+ "n_common": 11419,
+ "n_paper_sample": 12502,
+ "n_neg": 10379,
+ "pir_missing_rate": 0.09188998589562765,
+ "full": {
+  "P": {
+   "logor": 0.13632290239643693,
+   "se": 0.09080576404609754,
+   "n": 11419
+  },
+  "Ps": {
+   "logor": 0.12511163614254325,
+   "se": 0.08741109627700511,
+   "n": 12502
+  },
+  "A": {
+   "logor": 0.11192875675265306,
+   "se": 0.09330853531942736,
+   "n": 11419
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": -0.011211266253893681,
+ "E3a_A": {
+  "delta": -0.02439414564378388,
+  "lo": -0.04399047406023809,
+  "hi": -0.009972410985996395,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.02439414564378388,
+  "lo": -0.04399047406023809,
+  "hi": -0.009972410985996395,
+  "n_boot": 2000,
+  "class": "negative",
+  "note": "DAG B adds the same variables as DAG A"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 114
+}

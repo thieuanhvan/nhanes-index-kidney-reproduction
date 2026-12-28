@@ -1,0 +1,74 @@
+{
+ "rec_id": "e76d3d1271",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D4b",
+ "flag_outcome_component": false,
+ "missing_A": "education|pir",
+ "missing_B": "education|pir|physical_activity",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "fasting",
+ "target": "x",
+ "target_sd": 1.31773879014908,
+ "n_terms": 14,
+ "added_A": [
+  "educ3__gt_hs",
+  "educ3__hs_ged",
+  "pir"
+ ],
+ "added_B": [
+  "educ3__gt_hs",
+  "educ3__hs_ged",
+  "pir",
+  "c_pa"
+ ],
+ "n_common": 16390,
+ "n_paper_sample": 17919,
+ "n_neg": 14949,
+ "pir_missing_rate": 0.08727628060069945,
+ "full": {
+  "P": {
+   "logor": 0.12868024942841366,
+   "se": 0.032703866427709415,
+   "n": 16390
+  },
+  "Ps": {
+   "logor": 0.12064703603181365,
+   "se": 0.031188710005683167,
+   "n": 17919
+  },
+  "A": {
+   "logor": 0.1115628722043567,
+   "se": 0.032402211968863,
+   "n": 16390
+  },
+  "B": {
+   "logor": 0.10923075266068376,
+   "se": 0.03248250898622443,
+   "n": 16390
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": -0.008033213396600014,
+ "E3a_A": {
+  "delta": -0.017117377224056957,
+  "lo": -0.024660782888175047,
+  "hi": -0.0099756836465491,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.019449496767729904,
+  "lo": -0.027372939571022843,
+  "hi": -0.011701768385284717,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 183
+}

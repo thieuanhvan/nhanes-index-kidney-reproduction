@@ -1,0 +1,70 @@
+{
+ "rec_id": "ac96396902",
+ "family": "F5_other",
+ "dag_family": "D2",
+ "flag_outcome_component": true,
+ "missing_A": "diabetes_dx",
+ "missing_B": "diabetes_dx|physical_activity",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "mec",
+ "target": "x",
+ "target_sd": 0.28787559172026894,
+ "n_terms": 16,
+ "added_A": [
+  "c_dm_dx"
+ ],
+ "added_B": [
+  "c_dm_dx",
+  "c_pa"
+ ],
+ "n_common": 16412,
+ "n_paper_sample": 16420,
+ "n_neg": 14802,
+ "pir_missing_rate": 0.0952980265807491,
+ "full": {
+  "P": {
+   "logor": 0.15485125699531835,
+   "se": 0.028997181573256686,
+   "n": 16412
+  },
+  "Ps": {
+   "logor": 0.1557174354463858,
+   "se": 0.028944505855505936,
+   "n": 16420
+  },
+  "A": {
+   "logor": 0.1495675686397913,
+   "se": 0.029764007996922363,
+   "n": 16412
+  },
+  "B": {
+   "logor": 0.14656907481151468,
+   "se": 0.029400010325453578,
+   "n": 16412
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.0008661784510674564,
+ "E3a_A": {
+  "delta": -0.005283688355527061,
+  "lo": -0.014423341075405865,
+  "hi": 0.002771805385301564,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.008282182183803666,
+  "lo": -0.017320950975928662,
+  "hi": 0.0007244929218401207,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 114
+}

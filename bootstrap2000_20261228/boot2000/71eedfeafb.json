@@ -1,0 +1,65 @@
+{
+ "rec_id": "71eedfeafb",
+ "family": "F3_diet_life",
+ "dag_family": "D4b",
+ "flag_outcome_component": false,
+ "missing_A": "pir",
+ "missing_B": "pir",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "diet_day1",
+ "target": "x",
+ "target_sd": 7.1704236846380445,
+ "n_terms": 15,
+ "added_A": [
+  "pir"
+ ],
+ "added_B": [
+  "pir"
+ ],
+ "n_common": 27932,
+ "n_paper_sample": 30410,
+ "n_neg": 25595,
+ "pir_missing_rate": 0.08262643268794924,
+ "full": {
+  "P": {
+   "logor": -0.15187535753125775,
+   "se": 0.023167109877200227,
+   "n": 27932
+  },
+  "Ps": {
+   "logor": -0.14372022020176792,
+   "se": 0.022024481240842757,
+   "n": 30410
+  },
+  "A": {
+   "logor": -0.13452135928985193,
+   "se": 0.023509168730660158,
+   "n": 27932
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.008155137329489831,
+ "E3a_A": {
+  "delta": 0.01735399824140582,
+  "lo": 0.0101658958484243,
+  "hi": 0.025780303146517053,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": 0.01735399824140582,
+  "lo": 0.0101658958484243,
+  "hi": 0.025780303146517053,
+  "n_boot": 2000,
+  "class": "negative",
+  "note": "DAG B adds the same variables as DAG A"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 224
+}

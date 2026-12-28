@@ -1,0 +1,70 @@
+{
+ "rec_id": "1c8c318fda",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D5",
+ "flag_outcome_component": true,
+ "missing_A": "pir",
+ "missing_B": "pir|physical_activity",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "mec",
+ "target": "x",
+ "target_sd": 0.9975696780343974,
+ "n_terms": 20,
+ "added_A": [
+  "pir"
+ ],
+ "added_B": [
+  "pir",
+  "c_pa"
+ ],
+ "n_common": 13232,
+ "n_paper_sample": 14419,
+ "n_neg": 12030,
+ "pir_missing_rate": 0.0891432106402722,
+ "full": {
+  "P": {
+   "logor": 0.6348940587666154,
+   "se": 0.0625271986453755,
+   "n": 13232
+  },
+  "Ps": {
+   "logor": 0.6334663141719007,
+   "se": 0.05805866574052564,
+   "n": 14419
+  },
+  "A": {
+   "logor": 0.6369471972434647,
+   "se": 0.06283092942963721,
+   "n": 13232
+  },
+  "B": {
+   "logor": 0.6335745695768912,
+   "se": 0.06293652610877448,
+   "n": 13232
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": -0.0014277445947147305,
+ "E3a_A": {
+  "delta": 0.002053138476849292,
+  "lo": -0.0035799188765795907,
+  "hi": 0.009029115439288374,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.0013194891897242433,
+  "lo": -0.008690310912991089,
+  "hi": 0.006967894283456588,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 222
+}

@@ -1,0 +1,59 @@
+{
+ "rec_id": "69700c2b09",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D4a",
+ "flag_outcome_component": false,
+ "missing_A": "",
+ "missing_B": "lipid_drugs",
+ "label_A": "sufficient",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "mec",
+ "target": "x",
+ "target_sd": 1.698513392188629,
+ "n_terms": 22,
+ "added_A": [],
+ "added_B": [
+  "c_lipid_rx"
+ ],
+ "n_common": 3565,
+ "n_paper_sample": 3636,
+ "n_neg": 3261,
+ "pir_missing_rate": 0.08131241084165478,
+ "full": {
+  "P": {
+   "logor": 0.0948531143207725,
+   "se": 0.05699594271854279,
+   "n": 3565
+  },
+  "Ps": {
+   "logor": 0.09066598485589401,
+   "se": 0.05708344321173842,
+   "n": 3636
+  },
+  "B": {
+   "logor": 0.09417656995412557,
+   "se": 0.05735629265924007,
+   "n": 3565
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": -0.004187129464878481,
+ "E3a_A": {
+  "class": "negative",
+  "note": "nothing missing under DAG A (or all present)"
+ },
+ "E3a_B": {
+  "delta": -0.0006765443666469223,
+  "lo": -0.013835838497671489,
+  "hi": 0.010529378006345047,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 50
+}

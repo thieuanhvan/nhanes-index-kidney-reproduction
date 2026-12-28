@@ -1,0 +1,7 @@
+94132d0c1a run mec nC 37013 A negative  B negative neg None pos na 940 s
+cef539b61e run fasting nC 10493 A negative  B negative neg None pos na 205 s
+ac96396902 run mec nC 16412 A negative -0.0053 B negative neg None pos na 114 s
+53ca68a923 run fasting nC 9944 A negative  B negative neg None pos na 47 s
+6b7f67827b run fasting nC 7756 A negative -0.0018 B negative neg None pos na 29 s
+b966d3cfdc run diet_day1 nC 4807 A negative 0.0682 B negative neg None pos na 16 s
+ea130293e0 run fasting nC 1605 A negative -0.002 B negative neg None pos na 9 s

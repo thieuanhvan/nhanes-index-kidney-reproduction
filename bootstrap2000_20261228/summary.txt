@@ -1,0 +1,2 @@
+E3a_A papers 19 class changes [] firm 0 unflagged 13 within +-log1.10, B500 and B2000 11 11 largest shift of a CI limit 0.0045 median 0.0009 n_boot min 2000
+E3a_B papers 38 class changes [] firm 0 unflagged 26 within +-log1.10, B500 and B2000 23 23 largest shift of a CI limit 0.0161 median 0.0008 n_boot min 2000

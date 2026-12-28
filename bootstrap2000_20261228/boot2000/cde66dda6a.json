@@ -1,0 +1,72 @@
+{
+ "rec_id": "cde66dda6a",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D1",
+ "flag_outcome_component": false,
+ "missing_A": "smoking",
+ "missing_B": "smoking|lipid_drugs",
+ "label_A": "missing",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "fasting",
+ "target": "x",
+ "target_sd": 0.7516238580511275,
+ "n_terms": 22,
+ "added_A": [
+  "smoking__current",
+  "smoking__former"
+ ],
+ "added_B": [
+  "smoking__current",
+  "smoking__former",
+  "c_lipid_rx"
+ ],
+ "n_common": 17315,
+ "n_paper_sample": 17709,
+ "n_neg": 15833,
+ "pir_missing_rate": 0.08633029164430131,
+ "full": {
+  "P": {
+   "logor": -0.041063864718037586,
+   "se": 0.08430181156683146,
+   "n": 17315
+  },
+  "Ps": {
+   "logor": -0.02525754479389052,
+   "se": 0.08048510461903867,
+   "n": 17709
+  },
+  "A": {
+   "logor": -0.06039863537389951,
+   "se": 0.08450032922362997,
+   "n": 17315
+  },
+  "B": {
+   "logor": -0.052705003159591715,
+   "se": 0.08515359782735613,
+   "n": 17315
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.015806319924147067,
+ "E3a_A": {
+  "delta": -0.01933477065586192,
+  "lo": -0.04356724037280116,
+  "hi": 0.000570265606777394,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "E3a_B": {
+  "delta": -0.011641138441554129,
+  "lo": -0.037761276580389885,
+  "hi": 0.011887918452312438,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 339
+}

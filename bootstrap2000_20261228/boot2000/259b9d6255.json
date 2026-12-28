@@ -1,0 +1,60 @@
+{
+ "rec_id": "259b9d6255",
+ "family": "F4_lipid_anthro",
+ "dag_family": "D4b",
+ "flag_outcome_component": false,
+ "missing_A": "",
+ "missing_B": "alcohol|physical_activity",
+ "label_A": "sufficient",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "mec",
+ "target": "x_q4",
+ "target_sd": 1.0,
+ "n_terms": 19,
+ "added_A": [],
+ "added_B": [
+  "c_alc",
+  "c_pa"
+ ],
+ "n_common": 4641,
+ "n_paper_sample": 4863,
+ "n_neg": 4190,
+ "pir_missing_rate": 0.09307077837637005,
+ "full": {
+  "P": {
+   "logor": 0.4236455859855735,
+   "se": 0.16606488540632947,
+   "n": 4641
+  },
+  "Ps": {
+   "logor": 0.4166347139422163,
+   "se": 0.16176486298551468,
+   "n": 4863
+  },
+  "B": {
+   "logor": 0.4068401477891501,
+   "se": 0.16906295976345406,
+   "n": 4641
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": -0.007010872043357208,
+ "E3a_A": {
+  "class": "negative",
+  "note": "nothing missing under DAG A (or all present)"
+ },
+ "E3a_B": {
+  "delta": -0.016805438196423383,
+  "lo": -0.07053429264089957,
+  "hi": 0.0345534973121214,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 49
+}

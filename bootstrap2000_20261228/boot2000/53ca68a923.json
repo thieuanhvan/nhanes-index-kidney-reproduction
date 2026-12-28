@@ -1,0 +1,60 @@
+{
+ "rec_id": "53ca68a923",
+ "family": "F2_inflam",
+ "dag_family": "D2",
+ "flag_outcome_component": true,
+ "missing_A": "",
+ "missing_B": "alcohol|physical_activity",
+ "label_A": "sufficient",
+ "label_B": "missing",
+ "status": "run",
+ "weight_kind": "fasting",
+ "target": "cally_q4",
+ "target_sd": 1.0,
+ "n_terms": 21,
+ "added_A": [],
+ "added_B": [
+  "c_alc",
+  "c_pa"
+ ],
+ "n_common": 9944,
+ "n_paper_sample": 10490,
+ "n_neg": 9097,
+ "pir_missing_rate": 0.07986368350866795,
+ "full": {
+  "P": {
+   "logor": -0.38310756695445985,
+   "se": 0.11199526904992353,
+   "n": 9944
+  },
+  "Ps": {
+   "logor": -0.37918667749510204,
+   "se": 0.10951863118836432,
+   "n": 10490
+  },
+  "B": {
+   "logor": -0.37835096721037514,
+   "se": 0.11247506190735988,
+   "n": 9944
+  }
+ },
+ "boot_failed_fits": 0,
+ "log": [],
+ "sample_change": 0.0039208894593578125,
+ "E3a_A": {
+  "class": "negative",
+  "note": "nothing missing under DAG A (or all present)"
+ },
+ "E3a_B": {
+  "delta": 0.004756599744084711,
+  "lo": -0.004318736561614941,
+  "hi": 0.016573159293422866,
+  "n_boot": 2000,
+  "class": "negative"
+ },
+ "pos_control": {
+  "class": "na",
+  "note": "no age term"
+ },
+ "seconds": 47
+}

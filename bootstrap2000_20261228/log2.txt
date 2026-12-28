@@ -1,0 +1,8 @@
+79f1e21c4c run fasting nC 15884 A negative -0.0004 B negative neg None pos na 367 s
+3865be04bf run mec nC 30898 A negative  B negative neg None pos na 223 s
+ea03123ab4 run fasting nC 17181 A negative  B negative neg None pos na 209 s
+e76d3d1271 run fasting nC 16390 A negative -0.0171 B negative neg None pos na 183 s
+f1ad3fb0ff run fasting nC 7341 A negative -0.0062 B negative neg None pos na 125 s
+69700c2b09 run mec nC 3565 A negative  B negative neg None pos na 50 s
+ba21203b93 run mec nC 1362 A negative -0.0002 B negative neg None pos na 30 s
+d84bd11e2e run fasting nC 2940 A negative  B negative neg None pos na 21 s
